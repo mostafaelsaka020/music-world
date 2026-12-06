@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Instruments | Music World</title>
+    <meta name="description" content="Twelve instruments taught at your home: electric, classical and bass guitar, violin, piano, keyboard, mandolin, accordion, recorder, drums, cajon and vocal training.">
+    <meta name="theme-color" content="#060a13">
+    <meta property="og:title" content="Instruments | Music World">
+    <meta property="og:description" content="Twelve instruments taught at your home: electric, classical and bass guitar, violin, piano, keyboard, mandolin, accordion, recorder, drums, cajon and vocal training.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎵</text></svg>">
+
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Music World">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="instruments">
+
+    <div id="site-header"></div>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>Instruments</span></nav>
+                <span class="section-tag">INSTRUMENTS</span>
+                <h1>Explore Our Instruments</h1>
+                <p>Twelve instruments, taught at your home. Search, compare and find the one that fits you.</p>
+            </div>
+        </section>
+
+        <section class="section instruments">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">ALL INSTRUMENTS</span>
+                    <h2>Choose Your Instrument</h2>
+                    <p>Tap a card to see what you will learn, or search by name in English or Arabic.</p>
+                </div>
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search" id="instrumentSearch" dir="auto" placeholder="Search for an instrument... (guitar, piano, كمان)" aria-label="Search instruments" autocomplete="off">
+                </div>
+
+                <p class="advisor-hint">
+                    Not sure which instrument fits?
+                    <button type="button" id="advisorCta">Ask our Music Advisor</button>
+                </p>
+
+                <div class="filter-reset">
+                    <button type="button" id="resetFilter" hidden><i class="fa-solid fa-xmark"></i> Show all instruments</button>
+                </div>
+
+                <div class="cards-grid" id="instrumentGrid"></div>
+
+                <p class="search-empty" id="searchEmpty" hidden>
+                    No matching instrument found. Tell us what you want to learn and we will help you:
+                    <a href="https://wa.me/971562203929" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">QUICK GUIDE</span>
+                    <h2>Which Instruments Suit Which Age?</h2>
+                    <p>General guidance. The teacher checks each student's readiness in the first lesson.</p>
+                </div>
+                <div class="table-wrap">
+                    <table class="data-table">
+                        <thead><tr><th>Age</th><th>Good starting options</th><th>What lessons focus on</th></tr></thead>
+                        <tbody>
+                            <tr><td>3&ndash;5 years</td><td>Piano, keyboard, vocal (singing games), cajon (rhythm games), violin in a small size</td><td>Play, rhythm, listening and short sessions of about 20&ndash;30 minutes</td></tr>
+                            <tr><td>6&ndash;8 years</td><td>Piano, keyboard, recorder, cajon, classical guitar, violin, drums (starting on a practice pad)</td><td>Reading basics, simple pieces, hand coordination</td></tr>
+                            <tr><td>9&ndash;12 years</td><td>Every instrument. Popular choices: classical and electric guitar, drums, vocal</td><td>Technique and reading grow, first scales and chords</td></tr>
+                            <tr><td>13&ndash;17 years</td><td>Every instrument, including bass, accordion and mandolin</td><td>Favorite styles, playing with others, theory, performance</td></tr>
+                            <tr><td>Adults</td><td>Every instrument. Common starts: piano, guitar, vocal, cajon</td><td>Personal goals, flexible pace, short efficient practice</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">COMPARE</span>
+                    <h2>Instrument Comparison</h2>
+                    <p>A side-by-side look at what each instrument asks from you at home.</p>
+                </div>
+                <div class="table-wrap">
+                    <table class="data-table">
+                        <thead><tr><th>Instrument</th><th>Family</th><th>Good first age*</th><th>Sound level</th><th>What you need at home</th><th>First months</th></tr></thead>
+                        <tbody>
+                            <tr><td>Electric Guitar</td><td>Strings</td><td>About 9+ (short-scale earlier)</td><td>Quiet unplugged, loud with an amp</td><td>Guitar, amp, cable, tuner</td><td>Sore fingertips in the first weeks</td></tr>
+                            <tr><td>Classical Guitar</td><td>Strings</td><td>About 6&ndash;7+</td><td>Medium</td><td>Guitar, footstool, tuner</td><td>Gentle nylon strings</td></tr>
+                            <tr><td>Bass Guitar</td><td>Strings</td><td>About 10+</td><td>Needs an amp</td><td>Bass, amp, cable</td><td>Simple lines quickly, bigger stretches</td></tr>
+                            <tr><td>Violin (Kamanja)</td><td>Strings</td><td>From about 4&ndash;5 in small sizes</td><td>Can be squeaky at first</td><td>Right-size violin, bow, rosin, shoulder rest</td><td>Needs patience, pitch by ear</td></tr>
+                            <tr><td>Piano</td><td>Keys</td><td>About 4&ndash;5+</td><td>Adjustable on a digital piano</td><td>Piano or 88-key digital piano</td><td>Easiest to make the first sounds</td></tr>
+                            <tr><td>Keyboard</td><td>Keys</td><td>About 4&ndash;5+</td><td>Volume control and headphones</td><td>61+ key keyboard, stand, pedal</td><td>Easy start, many sounds</td></tr>
+                            <tr><td>Mandolin</td><td>Strings</td><td>About 8&ndash;9+</td><td>Bright, moderate</td><td>Mandolin, picks, tuner</td><td>Fretting needs finger precision</td></tr>
+                            <tr><td>Accordion</td><td>Free-reed</td><td>About 7+ (small sizes)</td><td>Loud</td><td>Right-size accordion</td><td>Coordinating both hands and bellows</td></tr>
+                            <tr><td>Recorder</td><td>Wind</td><td>About 6&ndash;7+</td><td>Can be shrill</td><td>Soprano recorder</td><td>Quick start, breath control</td></tr>
+                            <tr><td>Cajon</td><td>Percussion</td><td>About 5+</td><td>Quieter than a drum kit</td><td>Cajon</td><td>Quick start, great for songs</td></tr>
+                            <tr><td>Drums</td><td>Percussion</td><td>About 6+ (practice pad first)</td><td>Loud (a pad is quiet)</td><td>Practice pad, sticks, kit or electronic kit</td><td>Coordinating all four limbs</td></tr>
+                            <tr><td>Vocal Training</td><td>Voice</td><td>Any age (games for kids, technique from the teens)</td><td>n/a</td><td>Nothing needed</td><td>Breathing, posture, pitch</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="note-box">*Ages are general guidance only. Every child develops differently, and the teacher will check readiness in the first lesson.</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">INSTRUMENT FAMILIES</span>
+                    <h2>How Instruments Are Grouped</h2>
+                    <p>Learning one family often helps you understand the others.</p>
+                </div>
+                <div class="family-grid">
+                    <div class="family-card"><div class="fam-emoji">🎸</div><h3>Strings</h3><p>Electric, classical and bass guitar, violin and mandolin.</p></div>
+                    <div class="family-card"><div class="fam-emoji">🎹</div><h3>Keys</h3><p>Piano and keyboard. Every note is laid out in front of you.</p></div>
+                    <div class="family-card"><div class="fam-emoji">🪗</div><h3>Free-reed</h3><p>The accordion plays melody and accompaniment together.</p></div>
+                    <div class="family-card"><div class="fam-emoji">🥁</div><h3>Percussion</h3><p>Drums and cajon train rhythm, timing and coordination.</p></div>
+                    <div class="family-card"><div class="fam-emoji">🎤</div><h3>Voice &amp; Wind</h3><p>Vocal training and the recorder, both built on breath control.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="cta-band">
+                    <h2>Not Sure Which One to Choose?</h2>
+                    <p>Tell the Music Advisor the age and what you like, and get a suggestion in a minute. Or book a first lesson and let the teacher help you decide.</p>
+                    <div class="btn-row">
+                        <a href="register.html" class="btn btn-gold">Book a Lesson <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="https://wa.me/971562203929?text=Hello%20Music%20World%2C%20I%20have%20a%20question." class="btn btn-outline" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+    <noscript>
+        <p style="padding:20px;text-align:center;color:#fff;background:#0a1120">
+            Please enable JavaScript to see the menu and the full site.
+            You can always reach us on WhatsApp: +971 56 220 3929.
+        </p>
+    </noscript>
+
+    <script src="instruments.js"></script>
+    <script src="knowledge.js"></script>
+    <script src="layout.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>

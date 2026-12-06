@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | Music World</title>
+    <meta name="description" content="Register for music lessons at your home in Al Ain, Abu Dhabi or Dubai. Choose your instrument and we will arrange your first lesson.">
+    <meta name="theme-color" content="#060a13">
+    <meta property="og:title" content="Register | Music World">
+    <meta property="og:description" content="Register for music lessons at your home in Al Ain, Abu Dhabi or Dubai. Choose your instrument and we will arrange your first lesson.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎵</text></svg>">
+
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Music World">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="register">
+
+    <div id="site-header"></div>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>Register</span></nav>
+                <span class="section-tag">BOOK A LESSON</span>
+                <h1>Student Registration</h1>
+                <p>Fill in the short form and our team will contact you to arrange your first lesson at home.</p>
+            </div>
+        </section>
+
+        <section class="section booking" id="booking">
+
+        <div class="container booking-container">
+
+            <div class="booking-info">
+                <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to Home</a><br>
+                <span class="section-tag">START YOUR JOURNEY</span>
+
+                <h2>Book Your Music Lesson</h2>
+
+                <p>
+                    Complete the registration form and our team
+                    will contact you to arrange your first lesson.
+                </p>
+
+                <div class="booking-feature">
+                    <i class="fa-solid fa-house"></i>
+                    <div>
+                        <h4>At Your Home</h4>
+                        <p>Our teachers come to your location.</p>
+                    </div>
+                </div>
+
+                <div class="booking-feature">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <div>
+                        <h4>Flexible Schedule</h4>
+                        <p>Choose your preferred days and times.</p>
+                    </div>
+                </div>
+
+                <div class="booking-feature">
+                    <i class="fa-solid fa-music"></i>
+                    <div>
+                        <h4>Personalized Lessons</h4>
+                        <p>Training according to your level and goals.</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="booking-form" id="bookingForm">
+
+                <h3>Student Registration</h3>
+
+                <label for="studentName">Full Name</label>
+                <input type="text" id="studentName" placeholder="Your full name" autocomplete="name" required>
+
+                <label for="studentPhone">Phone Number</label>
+                <input type="tel" id="studentPhone" placeholder="+971..." autocomplete="tel" required>
+
+                <label for="studentEmail">Email Address</label>
+                <input type="email" id="studentEmail" placeholder="Your email" autocomplete="email">
+
+                <label for="instrument">Choose Instrument</label>
+                <select id="instrument" required>
+                    <option value="">Select Instrument</option>
+                    <option>Electric Guitar</option>
+                    <option>Classical Guitar</option>
+                    <option>Bass Guitar</option>
+                    <option>Violin / Kamanja</option>
+                    <option>Piano</option>
+                    <option>Keyboard</option>
+                    <option>Mandolin</option>
+                    <option>Accordion</option>
+                    <option>Recorder</option>
+                    <option>Cajon</option>
+                    <option>Drums</option>
+                    <option>Vocal Training</option>
+                    <option>Music Theory</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="level">Student Level</label>
+                <select id="level" required>
+                    <option value="">Select Level</option>
+                    <option>Beginner</option>
+                    <option>Intermediate</option>
+                    <option>Advanced</option>
+                </select>
+
+                <label for="age">Student Age</label>
+                <input type="number" id="age" min="3" max="100" placeholder="Age" required>
+
+                <label for="location">Location</label>
+                <select id="location" required>
+                    <option value="">Choose City</option>
+                    <option>Al Ain</option>
+                    <option>Abu Dhabi</option>
+                    <option>Dubai</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="message">Additional Information</label>
+                <textarea id="message" placeholder="Tell us about your musical goals..."></textarea>
+
+                <button type="submit" class="btn btn-gold form-button">
+                    Submit Registration
+                </button>
+
+                <p id="formMessage" class="form-message" role="status"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <noscript>
+        <p style="padding:20px;text-align:center;color:#fff;background:#0a1120">
+            Please enable JavaScript to see the menu and the full site.
+            You can always reach us on WhatsApp: +971 56 220 3929.
+        </p>
+    </noscript>
+
+    <script src="instruments.js"></script>
+    <script src="knowledge.js"></script>
+    <script src="layout.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
