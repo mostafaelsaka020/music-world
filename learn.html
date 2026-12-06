@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Music Learning Guide | Music World</title>
+    <meta name="description" content="Free music learning guide in English and Arabic: choosing an instrument, practice tips, music theory basics, buying advice and tips for parents.">
+    <meta name="theme-color" content="#060a13">
+    <meta property="og:title" content="Music Learning Guide | Music World">
+    <meta property="og:description" content="Free music learning guide in English and Arabic: choosing an instrument, practice tips, music theory basics, buying advice and tips for parents.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎵</text></svg>">
+
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Music World">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="learn">
+
+    <div id="site-header"></div>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>Learn</span></nav>
+                <span class="section-tag">MUSIC LEARNING GUIDE</span>
+                <h1>Learn About Music</h1>
+                <p>Practical guides on choosing an instrument, practicing, theory, buying and more. In English and Arabic.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">ROADMAP</span>
+                    <h2>A Typical Learning Roadmap</h2>
+                    <p>Every student is different, but most journeys follow this shape.</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="timeline-number">01</span>
+                        <h3>The First Weeks</h3>
+                        <p>First sounds, posture and a first simple song. The goal is comfort and a regular practice habit.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-number">02</span>
+                        <h3>The First 3 Months</h3>
+                        <p>A handful of songs, basic reading and rhythm, and short daily practice that has become normal.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-number">03</span>
+                        <h3>3 to 12 Months</h3>
+                        <p>More reliable technique, scales and chords, longer pieces and the first small performances at home.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-number">04</span>
+                        <h3>Year One and Beyond</h3>
+                        <p>Refining style and expression, sight-reading, improvisation and performance, with new challenges chosen by the student.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">THE GUIDE</span>
+                    <h2>Everything in One Place</h2>
+                    <p>Browse by topic, search, or switch the language.</p>
+                </div>
+                <div class="kb-tools">
+                    <button type="button" id="kbLang">عربي</button>
+                    <div class="kb-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="search" id="kbSearch" dir="auto" placeholder="Search the guide... (practice, scales, كمان)" aria-label="Search the guide" autocomplete="off">
+                    </div>
+                </div>
+
+                <div class="learn-layout">
+                    <aside class="learn-side">
+                        <h4>Topics</h4>
+                        <nav class="toc" id="learnToc" aria-label="Topics"></nav>
+                    </aside>
+                    <div id="learnContent"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="cta-band">
+                    <h2>Want Personal Guidance?</h2>
+                    <p>A guide is a great start. A teacher at your home turns it into progress.</p>
+                    <div class="btn-row">
+                        <a href="register.html" class="btn btn-gold">Book a Lesson <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="https://wa.me/971562203929?text=Hello%20Music%20World%2C%20I%20have%20a%20question." class="btn btn-outline" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+    <noscript>
+        <p style="padding:20px;text-align:center;color:#fff;background:#0a1120">
+            Please enable JavaScript to see the menu and the full site.
+            You can always reach us on WhatsApp: +971 56 220 3929.
+        </p>
+    </noscript>
+
+    <script src="instruments.js"></script>
+    <script src="knowledge.js"></script>
+    <script src="layout.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
